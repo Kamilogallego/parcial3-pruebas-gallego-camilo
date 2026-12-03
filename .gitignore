@@ -8,3 +8,4 @@ frontend/blob-report/
 .vscode/
 *.iml
 .DS_Store
+.claude/
